@@ -31,6 +31,7 @@ dialog.reflex[open]{animation:rfx-in .25s ease-out}dialog.reflex[open]::backdrop
 dialog.reflex.closing{animation:rfx-out .25s ease-in forwards}dialog.reflex.closing::backdrop{animation:rfx-fade .25s ease-in reverse forwards}
 @keyframes rfx-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}@keyframes rfx-out{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(.96)}}@keyframes rfx-fade{from{opacity:0}to{opacity:1}}
 .reflex-close:hover{border-color:#C86D51!important;color:#B4573D!important}.reflex-close:focus{outline:none}.reflex-close:focus-visible{outline:2px solid #B4573D;outline-offset:3px}
+.btn-ghost{transition:background .3s,color .3s,transform .3s}.btn-ghost:hover{background:#3D5A4C!important;color:#FAF7F2!important;transform:translateY(-2px)}.btn-ghost:hover span{color:#3D5A4C}
 .step:hover,.step:focus-visible{border-color:#C86D51!important}.step:focus-visible{outline:2px solid #B4573D;outline-offset:3px}.step .step-more{transition:transform .3s}.step:hover .step-more{transform:translateX(3px)}.step:hover .step-icon{border-color:#C86D51}
 .step-arrow,.step-line{display:none!important}
 @media (min-width:900px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:48px!important}.step-arrow{display:flex!important}.step-line{display:block!important}}
